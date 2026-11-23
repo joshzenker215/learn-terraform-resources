@@ -2,7 +2,8 @@
 # SPDX-License-Identifier: MPL-2.0
 
 provider "aws" {
-  region = "us-east-2"
+  region  = "us-east-2"
+  profile = "my-dev-profile"
 }
 
 provider "random" {}
