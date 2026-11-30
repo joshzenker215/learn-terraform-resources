@@ -14,6 +14,7 @@ resource "aws_instance" "web" {
   ami           = "ami-07c7e8b60dec8165c"
   instance_type = "t2.micro"
   user_data     = file("init-script.sh")
+  vpc_security_group_ids = [aws_security_group.web-sg.id]
 
   tags = {
     Name = random_pet.name.id
