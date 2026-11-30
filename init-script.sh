@@ -5,7 +5,7 @@
 yum update -y
 yum -y remove httpd
 yum -y remove httpd-tools
-yum install -y httpd php mysql-server php-mysqlnd
+yum install -y httpd php8.5 mariadb123-server php-mysqlnd
 service httpd start
 chkconfig httpd on
 
